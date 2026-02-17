@@ -1,0 +1,100 @@
+<!DOCTYPE html><html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hilary & Douglas — 2 anos de amor</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+  <style>
+    
+{ margin: 0; padding: 0; box-sizing: border-box; }body {
+font-family: 'Poppins', sans-serif;
+background: linear-gradient(180deg, #fff5f7, #ffffff);
+color: #4a2c2a;
+line-height: 1.6;
+}
+
+section { padding: 60px 20px; max-width: 900px; margin: auto; }
+
+h1, h2 {
+  font-family: 'Playfair Display', serif;
+  text-align: center;
+}
+
+h1 { font-size: 2.8rem; margin-bottom: 10px; }
+h2 { font-size: 2rem; margin-bottom: 25px; }
+
+.hero {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background: url('foto-capa.jpg') center/cover no-repeat;
+  position: relative;
+}
+
+.hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(255, 240, 245, 0.75);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+  padding: 20px;
+}
+
+.hero p {
+  font-size: 1.1rem;
+  margin-top: 10px;
+}
+
+.divider {
+  width: 80px;
+  height: 3px;
+  background: #c48b8b;
+  margin: 20px auto;
+  border-radius: 10px;
+}
+
+.story p {
+  text-align: center;
+  font-size: 1.05rem;
+  max-width: 700px;
+  margin: auto;
+}
+
+.timeline {
+  display: grid;
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.timeline div {
+  background: #fff;
+  border-radius: 15px;
+  padding: 20px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+  text-align: center;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 15px;
+}
+
+.gallery img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 15px;
+}
+
+.letter {
+  background: #fff;
+  border-radius: 20px;
+  padding: 30px;
